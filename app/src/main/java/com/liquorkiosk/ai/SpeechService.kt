@@ -4,8 +4,8 @@ import com.microsoft.cognitiveservices.speech.*
 
 class SpeechService {
 
-    private val speechKey = "DBVEPXnRZ36rEDUMDKiPhS4oR6fMi2Aa3JpQD5Y3SfxAmq7wT88GJQQJ99CBACYeBjFXJ3w3AAAYACOGYMP5"
-    private val region = "eastus"
+    private val speechKey = 
+    private val region = 
 
     fun speak(text: String) {
         val config = SpeechConfig.fromSubscription(speechKey, region)

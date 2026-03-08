@@ -11,7 +11,7 @@ class AzureOpenAIService {
     private val endpoint =
         "https://eastus.api.cognitive.microsoft.com/"
 
-    private val apiKey = "9wbqIeyn9TQMEVSEgBFWCxZm0ohvHRXgyUqkgLLAaODKG0ZILkkPJQQJ99CBACYeBjFXJ3w3AAAYACOGJIwG"
+    private val apiKey = 
 
     suspend fun getResponse(message: String): String =
         withContext(Dispatchers.IO) {
